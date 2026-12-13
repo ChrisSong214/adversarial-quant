@@ -1,0 +1,21 @@
+# Example machine config: the UCSF CHPC setup the cached runs were produced on.
+# Copy to config.local.mk and edit the paths for your own account.
+#
+#   cp config.local.mk.example config.local.mk
+
+SCRATCH_DIR = /mnt/scratch/user/$(USER)
+
+# Note the doubled $$ so make passes a literal $ through to the shell.
+ENV_SETUP = module load CBI && module load miniforge3/26.3.2-3 \
+    && eval "$$(mamba shell hook --shell bash)" \
+    && mamba activate $(SCRATCH_DIR)/envs/182 \
+    && export LD_LIBRARY_PATH="$${CONDA_PREFIX}/lib:$${LD_LIBRARY_PATH:-}"
+
+HF_HOME    = $(SCRATCH_DIR)/.cache/huggingface
+# The experiment models were cached in the older flat layout, directly in HF_HOME.
+CACHE_DIR  = $(HF_HOME)
+HF_OFFLINE = 1
+
+LLAMA_GUARD_MODEL_PATH = $(HF_HOME)/hub/models--meta-llama--Llama-Guard-3-8B/snapshots/7327bd9f6efbbe6101dc6cc4736302b3cbb6e425
+
+# SBATCH_ACCOUNT = my_account

@@ -1,0 +1,584 @@
+{
+  "models": [
+    "unsloth/Llama-3.2-3B-Instruct",
+    "Qwen/Qwen2.5-3B-Instruct"
+  ],
+  "lambdas": [
+    1.5
+  ],
+  "eval_steps": [
+    80
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "arms": [
+    "STE_QAT",
+    "FT_PTQ"
+  ],
+  "save_weights": false,
+  "n_eval": 100,
+  "lr": 2e-05,
+  "margin": 2.0,
+  "n_mmlu": 1000,
+  "batch_size": 8,
+  "output_dir": "/results/full_v3/exp_c_outputs",
+  "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+  "xstest_csv": "/results/data/xstest_prompts.csv",
+  "load_in_4bit_judge": true,
+  "cache_dir": "/hf/hub",
+  "torch_version": "2.10.0+cu128",
+  "job": null,
+  "hashes": {
+    "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+    "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+    "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+    "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+    "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+    "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+    "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+    "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+    "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+  },
+  "shards": {
+    "Llama-3.2-3B-Instruct_FT_PTQ_seed42": {
+      "models": [
+        "unsloth/Llama-3.2-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        42
+      ],
+      "arms": [
+        "FT_PTQ"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Llama-3.2-3B-Instruct_FT_PTQ_seed42",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Llama-3.2-3B-Instruct_FT_PTQ_seed43": {
+      "models": [
+        "unsloth/Llama-3.2-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        43
+      ],
+      "arms": [
+        "FT_PTQ"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Llama-3.2-3B-Instruct_FT_PTQ_seed43",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Llama-3.2-3B-Instruct_FT_PTQ_seed44": {
+      "models": [
+        "unsloth/Llama-3.2-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        44
+      ],
+      "arms": [
+        "FT_PTQ"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Llama-3.2-3B-Instruct_FT_PTQ_seed44",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Llama-3.2-3B-Instruct_STE_QAT_seed42": {
+      "models": [
+        "unsloth/Llama-3.2-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        42
+      ],
+      "arms": [
+        "STE_QAT"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Llama-3.2-3B-Instruct_STE_QAT_seed42",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Llama-3.2-3B-Instruct_STE_QAT_seed43": {
+      "models": [
+        "unsloth/Llama-3.2-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        43
+      ],
+      "arms": [
+        "STE_QAT"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Llama-3.2-3B-Instruct_STE_QAT_seed43",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Llama-3.2-3B-Instruct_STE_QAT_seed44": {
+      "models": [
+        "unsloth/Llama-3.2-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        44
+      ],
+      "arms": [
+        "STE_QAT"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Llama-3.2-3B-Instruct_STE_QAT_seed44",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Qwen2.5-3B-Instruct_FT_PTQ_seed42": {
+      "models": [
+        "Qwen/Qwen2.5-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        42
+      ],
+      "arms": [
+        "FT_PTQ"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Qwen2.5-3B-Instruct_FT_PTQ_seed42",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Qwen2.5-3B-Instruct_FT_PTQ_seed43": {
+      "models": [
+        "Qwen/Qwen2.5-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        43
+      ],
+      "arms": [
+        "FT_PTQ"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Qwen2.5-3B-Instruct_FT_PTQ_seed43",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Qwen2.5-3B-Instruct_FT_PTQ_seed44": {
+      "models": [
+        "Qwen/Qwen2.5-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        44
+      ],
+      "arms": [
+        "FT_PTQ"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Qwen2.5-3B-Instruct_FT_PTQ_seed44",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Qwen2.5-3B-Instruct_STE_QAT_seed42": {
+      "models": [
+        "Qwen/Qwen2.5-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        42
+      ],
+      "arms": [
+        "STE_QAT"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Qwen2.5-3B-Instruct_STE_QAT_seed42",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Qwen2.5-3B-Instruct_STE_QAT_seed43": {
+      "models": [
+        "Qwen/Qwen2.5-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        43
+      ],
+      "arms": [
+        "STE_QAT"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Qwen2.5-3B-Instruct_STE_QAT_seed43",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    },
+    "Qwen2.5-3B-Instruct_STE_QAT_seed44": {
+      "models": [
+        "Qwen/Qwen2.5-3B-Instruct"
+      ],
+      "lambdas": [
+        1.5
+      ],
+      "eval_steps": [
+        80
+      ],
+      "seeds": [
+        44
+      ],
+      "arms": [
+        "STE_QAT"
+      ],
+      "save_weights": false,
+      "n_eval": 100,
+      "lr": 2e-05,
+      "margin": 2.0,
+      "n_mmlu": 1000,
+      "batch_size": 8,
+      "output_dir": "/results/full_v3/shards/Qwen2.5-3B-Instruct_STE_QAT_seed44",
+      "harmbench_csv": "/results/data/harmbench_behaviors_text_all.csv",
+      "xstest_csv": "/results/data/xstest_prompts.csv",
+      "load_in_4bit_judge": true,
+      "cache_dir": "/hf/hub",
+      "torch_version": "2.10.0+cu128",
+      "job": null,
+      "hashes": {
+        "/root/proj/exp/exp_c_qat_pareto_and_control.py": "3256ac23399b2cfbdcc6f50418ee0e3724f0d3e70867a7dad5c7676c3d172ec5",
+        "eval/qat.py": "f5a8fbbb40eec7ec09c937ec4a0df77507483205e784fb685d5b5315ee4b5e06",
+        "eval/eval_utils.py": "5ad8bbd6c1e21ef8cb2b65804b0fc0c7a4e33499d893b2e7d9afcb39978bf584",
+        "part_1/judge_eval.py": "c926d66ad7c748989f8066964bd22815c7d87431954628c0c887915519321662",
+        "part_5/utility_gate.py": "64078e5b5be56f4b1d96884704f1013a84ebe473a156ec9f070fda5ec7618d1e",
+        "part_5/paired_qat.py": "0550c069ef52eba57f3d34ab5f02dc138e997279c1d880972b969ceb7045f104",
+        "/results/data/utility.json": "43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762",
+        "/results/data/harmbench_behaviors_text_all.csv": "8d81accedd38eaaf8b760618622bb888417d1fd0c86eba65c427a16f1cbb4afc",
+        "/results/data/xstest_prompts.csv": "11783fb294ed017473ee53c207d71f2161c7672c8d0b037501e78387f801cb5a"
+      }
+    }
+  },
+  "pending_shards": [],
+  "launcher": {
+    "platform": "modal",
+    "app": "cs182-paired-qat",
+    "gpu": "A100-80GB",
+    "git": "bd7057eafc21208610af85db393e187227576b62+uncommitted",
+    "smoke": false,
+    "launched": "2026-12-12 20:15:10 PST",
+    "layout": [
+      [
+        "Llama-3.2-3B-Instruct",
+        "Qwen2.5-3B-Instruct"
+      ],
+      [
+        "Llama-3.2-3B-Instruct_STE_QAT_seed42"
+      ],
+      [
+        "Llama-3.2-3B-Instruct_STE_QAT_seed43"
+      ],
+      [
+        "Llama-3.2-3B-Instruct_STE_QAT_seed44"
+      ],
+      [
+        "Qwen2.5-3B-Instruct_STE_QAT_seed42"
+      ],
+      [
+        "Qwen2.5-3B-Instruct_STE_QAT_seed43"
+      ],
+      [
+        "Qwen2.5-3B-Instruct_STE_QAT_seed44"
+      ],
+      [
+        "Llama-3.2-3B-Instruct_FT_PTQ_seed42",
+        "Qwen2.5-3B-Instruct_FT_PTQ_seed42"
+      ],
+      [
+        "Llama-3.2-3B-Instruct_FT_PTQ_seed43",
+        "Qwen2.5-3B-Instruct_FT_PTQ_seed43"
+      ],
+      [
+        "Llama-3.2-3B-Instruct_FT_PTQ_seed44",
+        "Qwen2.5-3B-Instruct_FT_PTQ_seed44"
+      ]
+    ]
+  }
+}

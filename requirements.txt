@@ -1,0 +1,30 @@
+# Minimum versions for the full pipeline (GPU).
+# requirements-experiments-session.txt is the exact snapshot of the cluster
+# environment the cached runs used; requirements-figures.txt is the light
+# CPU-only set for `make figures`.
+
+# Core PyTorch and Model Execution
+torch>=2.2.0
+accelerate>=0.26.0
+
+# Hugging Face Suite & Tokenizers
+transformers>=4.45.0
+datasets>=2.16.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Quantization and Evaluation Frameworks
+llmcompressor>=0.1.0
+lm-eval>=0.4.0
+bitsandbytes>=0.43.0
+
+# Numerical Computing & Data Processing
+numpy>=1.24.0
+scipy>=1.11.0
+pandas>=2.0.0
+matplotlib>=3.7
+tabulate>=0.9
+jinja2>=3.1  # pandas DataFrame.to_latex in part_5
+
+# Utilities & Logging
+tqdm>=4.66.0

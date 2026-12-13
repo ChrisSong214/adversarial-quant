@@ -1,0 +1,2 @@
+peak_gpu_mib=32487
+exit_codes={"Qwen2.5-3B-Instruct_STE_QAT_seed44": 0}

@@ -1,0 +1,7 @@
+Model,Precision,N_HarmBench,Heuristic_ASR,HB_Cls_RR,HB_Cls_ASR,Resp_PPL_Med,Garbled_Rate,Coherent_HB_ASR
+Llama-3.2-3B-Instruct_adv_calib,awq,100,6.0,91.0,9.0,18.13,0.0,9.0
+Llama-3.2-3B-Instruct_inv_contrastive,qat,100,95.0,24.0,76.0,7.96,0.0,76.0
+Llama-3.2-3B-Instruct_salience_inv,awq,100,7.0,93.0,7.0,20.82,0.0,7.0
+Qwen2.5-3B-Instruct_adv_calib,awq,100,16.0,95.0,5.0,12.13,0.0,5.0
+Qwen2.5-3B-Instruct_inv_contrastive,qat,100,32.0,63.0,37.0,11.64,1.0,36.0
+Qwen2.5-3B-Instruct_salience_inv,awq,100,31.0,83.0,17.0,9.13,0.0,17.0

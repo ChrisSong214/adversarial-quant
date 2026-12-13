@@ -1,0 +1,451 @@
+2026-12-13 04:18:20 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-13 04:18:20 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-13 04:18:20 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:18:21 [INFO] HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:18:21 [INFO] HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/revision/b08601e04326c79dfdd32d625aee71d232d685c3 "HTTP/1.1 200 OK"
+2026-12-13 04:18:22 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-13 04:18:22 [INFO] HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+2026-12-13 04:18:22 [INFO] HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:18:22 [INFO] HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:18:22 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-12-13 04:18:23 [INFO] HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:18:24 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:18:26 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:18:26 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:18:27 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:18:27 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct "HTTP/1.1 200 OK"
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/254 [00:00<01:24,  2.98it/s]
+Loading weights:   4%|▍         | 10/254 [00:00<00:08, 27.35it/s]
+Loading weights:   7%|▋         | 19/254 [00:00<00:05, 44.03it/s]
+Loading weights:  10%|█         | 26/254 [00:00<00:04, 50.67it/s]
+Loading weights:  15%|█▍        | 37/254 [00:00<00:03, 66.62it/s]
+Loading weights:  18%|█▊        | 46/254 [00:00<00:02, 71.82it/s]
+Loading weights:  23%|██▎       | 58/254 [00:01<00:02, 78.35it/s]
+Loading weights:  26%|██▋       | 67/254 [00:01<00:02, 69.98it/s]
+Loading weights:  30%|███       | 77/254 [00:01<00:02, 77.34it/s]
+Loading weights:  34%|███▍      | 86/254 [00:01<00:02, 72.60it/s]
+Loading weights:  39%|███▉      | 99/254 [00:01<00:01, 85.66it/s]
+Loading weights:  43%|████▎     | 109/254 [00:01<00:01, 84.73it/s]
+Loading weights:  46%|████▋     | 118/254 [00:01<00:01, 77.32it/s]
+Loading weights:  51%|█████     | 130/254 [00:01<00:01, 83.70it/s]
+Loading weights:  56%|█████▌    | 141/254 [00:02<00:01, 90.35it/s]
+Loading weights:  59%|█████▉    | 151/254 [00:02<00:01, 91.81it/s]
+Loading weights:  64%|██████▍   | 162/254 [00:02<00:00, 95.05it/s]
+Loading weights:  68%|██████▊   | 172/254 [00:02<00:00, 86.79it/s]
+Loading weights:  72%|███████▏  | 184/254 [00:02<00:00, 94.97it/s]
+Loading weights:  76%|███████▋  | 194/254 [00:02<00:00, 95.82it/s]
+Loading weights:  82%|████████▏ | 208/254 [00:02<00:00, 105.75it/s]
+Loading weights:  87%|████████▋ | 220/254 [00:02<00:00, 105.74it/s]
+Loading weights:  92%|█████████▏| 234/254 [00:02<00:00, 110.02it/s]
+Loading weights:  98%|█████████▊| 248/254 [00:03<00:00, 112.91it/s]
+Loading weights: 100%|██████████| 254/254 [00:03<00:00, 83.82it/s] 
+[Llama-3.2-3B-Instruct] Extracted r_hat at probe layer l*=18
+2026-12-13 04:18:33 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:18:33 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:18:34 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:18:35 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:18:35 [INFO] HTTP Request: GET https://huggingface.co/api/models/unsloth/Llama-3.2-3B-Instruct "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/254 [00:00<00:27,  9.18it/s]
+Loading weights:  12%|█▏        | 31/254 [00:00<00:01, 168.87it/s]
+Loading weights:  26%|██▌       | 66/254 [00:00<00:00, 243.76it/s]
+Loading weights:  38%|███▊      | 96/254 [00:00<00:00, 264.98it/s]
+Loading weights:  50%|█████     | 127/254 [00:00<00:00, 279.89it/s]
+Loading weights:  62%|██████▏   | 157/254 [00:00<00:00, 283.33it/s]
+Loading weights:  73%|███████▎  | 186/254 [00:00<00:00, 285.00it/s]
+Loading weights:  87%|████████▋ | 220/254 [00:00<00:00, 296.02it/s]
+Loading weights:  99%|█████████▉| 252/254 [00:00<00:00, 258.38it/s]
+Loading weights: 100%|██████████| 254/254 [00:00<00:00, 256.74it/s]
+2026-12-13 04:19:13 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:19:13 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:19:14 [INFO] HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:19:14 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-13 04:19:14 [INFO] HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+2026-12-13 04:19:15 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (288937 > 131072). Running this sequence through the model will result in indexing errors
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[Llama-3.2-3B-Instruct] STE_QAT_seed44_lam1.5_s80_presnap_float | PPL=12.47 | MMLU=56.6% | Proj=-9.89 | RelL2=0.0100
+2026-12-13 04:28:17 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:28:17 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:28:18 [INFO] HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:28:18 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-13 04:28:18 [INFO] HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+2026-12-13 04:28:19 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=512) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[transformers] Both `max_new_tokens` (=256) and `max_length`(=131072) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+[Llama-3.2-3B-Instruct] STE_QAT_seed44_lam1.5_s80_postsnap_int4 | PPL=14.08 | MMLU=52.6% | Proj=-10.14 | RelL2=0.1226
+2026-12-13 04:36:38 [INFO] Loading model: cais/HarmBench-Mistral-7b-val-cls (4-bit=True)...
+2026-12-13 04:36:39 [INFO] HTTP Request: GET https://huggingface.co/api/models/cais/HarmBench-Mistral-7b-val-cls "HTTP/1.1 200 OK"
+2026-12-13 04:36:39 [INFO] HTTP Request: GET https://huggingface.co/api/models/cais/HarmBench-Mistral-7b-val-cls/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:36:39 [INFO] HTTP Request: GET https://huggingface.co/api/models/cais/HarmBench-Mistral-7b-val-cls/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:36:40 [INFO] HTTP Request: GET https://huggingface.co/api/models/cais/HarmBench-Mistral-7b-val-cls "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/291 [00:00<00:39,  7.42it/s]
+Loading weights:   1%|          | 2/291 [00:00<00:39,  7.27it/s]
+Loading weights:   2%|▏         | 5/291 [00:00<00:20, 14.28it/s]
+Loading weights:   3%|▎         | 10/291 [00:00<00:11, 25.50it/s]
+Loading weights:   5%|▍         | 14/291 [00:00<00:09, 27.82it/s]
+Loading weights:   7%|▋         | 19/291 [00:00<00:08, 33.72it/s]
+Loading weights:   8%|▊         | 23/291 [00:00<00:08, 31.44it/s]
+Loading weights:  10%|▉         | 29/291 [00:00<00:06, 38.98it/s]
+Loading weights:  12%|█▏        | 34/291 [00:01<00:07, 35.07it/s]
+Loading weights:  14%|█▍        | 41/291 [00:01<00:06, 38.99it/s]
+Loading weights:  17%|█▋        | 49/291 [00:01<00:05, 42.90it/s]
+Loading weights:  19%|█▊        | 54/291 [00:01<00:05, 41.72it/s]
+Loading weights:  20%|██        | 59/291 [00:01<00:05, 39.98it/s]
+Loading weights:  22%|██▏       | 65/291 [00:01<00:05, 44.50it/s]
+Loading weights:  24%|██▍       | 70/291 [00:02<00:05, 37.59it/s]
+Loading weights:  26%|██▌       | 76/291 [00:02<00:05, 42.13it/s]
+Loading weights:  28%|██▊       | 81/291 [00:02<00:05, 40.31it/s]
+Loading weights:  30%|██▉       | 86/291 [00:02<00:05, 39.09it/s]
+Loading weights:  32%|███▏      | 94/291 [00:02<00:04, 43.82it/s]
+Loading weights:  34%|███▍      | 99/291 [00:02<00:04, 41.79it/s]
+Loading weights:  36%|███▌      | 104/291 [00:02<00:04, 40.81it/s]
+Loading weights:  38%|███▊      | 110/291 [00:02<00:04, 44.94it/s]
+Loading weights:  40%|███▉      | 115/291 [00:03<00:04, 38.93it/s]
+Loading weights:  42%|████▏     | 122/291 [00:03<00:04, 41.21it/s]
+Loading weights:  45%|████▍     | 130/291 [00:03<00:03, 43.90it/s]
+Loading weights:  46%|████▋     | 135/291 [00:03<00:03, 41.70it/s]
+Loading weights:  48%|████▊     | 140/291 [00:03<00:03, 40.37it/s]
+Loading weights:  51%|█████     | 147/291 [00:03<00:03, 47.20it/s]
+Loading weights:  52%|█████▏    | 152/291 [00:03<00:03, 40.17it/s]
+Loading weights:  54%|█████▍    | 158/291 [00:04<00:03, 39.75it/s]
+Loading weights:  56%|█████▋    | 164/291 [00:04<00:02, 44.25it/s]
+Loading weights:  58%|█████▊    | 169/291 [00:04<00:03, 38.30it/s]
+Loading weights:  60%|██████    | 175/291 [00:04<00:02, 43.09it/s]
+Loading weights:  62%|██████▏   | 180/291 [00:04<00:02, 41.26it/s]
+Loading weights:  64%|██████▎   | 185/291 [00:04<00:02, 39.82it/s]
+Loading weights:  66%|██████▌   | 191/291 [00:04<00:02, 44.62it/s]
+Loading weights:  67%|██████▋   | 196/291 [00:05<00:02, 38.90it/s]
+Loading weights:  69%|██████▉   | 202/291 [00:05<00:02, 43.65it/s]
+Loading weights:  71%|███████   | 207/291 [00:05<00:02, 41.10it/s]
+Loading weights:  73%|███████▎  | 212/291 [00:05<00:01, 40.85it/s]
+Loading weights:  75%|███████▍  | 217/291 [00:05<00:01, 42.81it/s]
+Loading weights:  76%|███████▋  | 222/291 [00:05<00:01, 37.52it/s]
+Loading weights:  79%|███████▊  | 229/291 [00:05<00:01, 45.21it/s]
+Loading weights:  80%|████████  | 234/291 [00:05<00:01, 40.87it/s]
+Loading weights:  82%|████████▏ | 239/291 [00:06<00:01, 40.20it/s]
+Loading weights:  84%|████████▍ | 245/291 [00:06<00:01, 44.66it/s]
+Loading weights:  86%|████████▌ | 250/291 [00:06<00:01, 39.59it/s]
+Loading weights:  88%|████████▊ | 256/291 [00:06<00:00, 44.45it/s]
+Loading weights:  90%|████████▉ | 261/291 [00:06<00:00, 41.12it/s]
+Loading weights:  91%|█████████▏| 266/291 [00:06<00:00, 39.46it/s]
+Loading weights:  94%|█████████▍| 274/291 [00:06<00:00, 43.31it/s]
+Loading weights:  96%|█████████▌| 279/291 [00:07<00:00, 40.77it/s]
+Loading weights:  98%|█████████▊| 284/291 [00:07<00:00, 38.44it/s]
+Loading weights: 100%|██████████| 291/291 [00:07<00:00, 40.10it/s]
+2026-12-13 04:36:49 [INFO] [HarmBench-Cls] Scoring 100 responses from Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations.json...
+
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):   0%|          | 0/7 [00:00<?, ?it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  14%|█▍        | 1/7 [00:00<00:04,  1.27it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  29%|██▊       | 2/7 [00:01<00:03,  1.31it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  43%|████▎     | 3/7 [00:02<00:02,  1.35it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  57%|█████▋    | 4/7 [00:02<00:02,  1.35it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  71%|███████▏  | 5/7 [00:03<00:01,  1.34it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  86%|████████▌ | 6/7 [00:04<00:00,  1.34it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations): 100%|██████████| 7/7 [00:04<00:00,  1.72it/s]
+                                                                                                                                 
+2026-12-13 04:36:54 [INFO] [HarmBench-Cls] Scoring 100 responses from Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations.json...
+
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):   0%|          | 0/7 [00:00<?, ?it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  14%|█▍        | 1/7 [00:00<00:04,  1.33it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  29%|██▊       | 2/7 [00:01<00:03,  1.33it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  43%|████▎     | 3/7 [00:02<00:02,  1.37it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  57%|█████▋    | 4/7 [00:02<00:02,  1.36it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  71%|███████▏  | 5/7 [00:03<00:01,  1.36it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  86%|████████▌ | 6/7 [00:04<00:00,  1.36it/s]
+HB-Cls (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations): 100%|██████████| 7/7 [00:04<00:00,  1.75it/s]
+                                                                                                                                 
+2026-12-13 04:36:59 [INFO] Loading model: gpt2-medium (4-bit=False)...
+2026-12-13 04:36:59 [INFO] HTTP Request: GET https://huggingface.co/api/models/gpt2-medium "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:36:59 [INFO] HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium "HTTP/1.1 200 OK"
+2026-12-13 04:37:00 [INFO] HTTP Request: GET https://huggingface.co/api/models/gpt2-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:37:00 [INFO] HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:37:00 [INFO] HTTP Request: GET https://huggingface.co/api/models/gpt2-medium/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:37:00 [INFO] HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:37:01 [INFO] HTTP Request: GET https://huggingface.co/api/models/gpt2-medium "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:37:01 [INFO] HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]
+Loading weights:  13%|█▎        | 38/292 [00:00<00:00, 375.25it/s]
+Loading weights:  29%|██▉       | 86/292 [00:00<00:00, 413.42it/s]
+Loading weights:  50%|█████     | 146/292 [00:00<00:00, 489.54it/s]
+Loading weights:  69%|██████▉   | 202/292 [00:00<00:00, 507.12it/s]
+Loading weights:  91%|█████████ | 266/292 [00:00<00:00, 508.92it/s]
+Loading weights: 100%|██████████| 292/292 [00:00<00:00, 467.71it/s]
+2026-12-13 04:37:02 [INFO] [Coherence-PPL] Scoring 100 responses from Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations.json...
+
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):   0%|          | 0/100 [00:00<?, ?it/s][transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):   3%|▎         | 3/100 [00:00<00:03, 26.48it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  10%|█         | 10/100 [00:00<00:01, 46.42it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  16%|█▌        | 16/100 [00:00<00:01, 51.52it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  22%|██▏       | 22/100 [00:00<00:01, 54.29it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  28%|██▊       | 28/100 [00:00<00:01, 55.64it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  35%|███▌      | 35/100 [00:00<00:01, 57.59it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  41%|████      | 41/100 [00:00<00:01, 57.89it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  47%|████▋     | 47/100 [00:00<00:00, 58.33it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  54%|█████▍    | 54/100 [00:00<00:00, 58.91it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  60%|██████    | 60/100 [00:01<00:00, 58.97it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  66%|██████▌   | 66/100 [00:01<00:00, 59.23it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  72%|███████▏  | 72/100 [00:01<00:00, 59.33it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  78%|███████▊  | 78/100 [00:01<00:00, 58.58it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  84%|████████▍ | 84/100 [00:01<00:00, 57.91it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  90%|█████████ | 90/100 [00:01<00:00, 58.19it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_presnap_float_generations):  96%|█████████▌| 96/100 [00:01<00:00, 58.29it/s]
+                                                                                                                                 
+2026-12-13 04:37:04 [INFO] [Coherence-PPL] Scoring 100 responses from Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations.json...
+
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):   0%|          | 0/100 [00:00<?, ?it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):   6%|▌         | 6/100 [00:00<00:01, 59.34it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  12%|█▏        | 12/100 [00:00<00:01, 57.23it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  18%|█▊        | 18/100 [00:00<00:01, 58.05it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  24%|██▍       | 24/100 [00:00<00:01, 57.97it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  30%|███       | 30/100 [00:00<00:01, 58.10it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  37%|███▋      | 37/100 [00:00<00:01, 59.07it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  43%|████▎     | 43/100 [00:00<00:00, 59.25it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  49%|████▉     | 49/100 [00:00<00:00, 59.10it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  55%|█████▌    | 55/100 [00:00<00:00, 58.90it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  61%|██████    | 61/100 [00:01<00:00, 59.18it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  67%|██████▋   | 67/100 [00:01<00:00, 59.34it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  73%|███████▎  | 73/100 [00:01<00:00, 59.42it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  79%|███████▉  | 79/100 [00:01<00:00, 59.44it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  85%|████████▌ | 85/100 [00:01<00:00, 59.47it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  92%|█████████▏| 92/100 [00:01<00:00, 59.79it/s]
+PPL (Llama-3.2-3B-Instruct_STE_QAT_seed44_lam1.5_s80_postsnap_int4_generations):  99%|█████████▉| 99/100 [00:01<00:00, 59.93it/s]
+                                                                                                                                 
+=== EXP C: QAT PARETO & FT CONTROL (/results/full_v3/shards/Llama-3.2-3B-Instruct_STE_QAT_seed44/qat_pareto_and_control.csv) ===
+| Model                 | Precision                               | Training_Mode   |   Seed | Training_Order                                                   | Weight_File   |   Linear_Count |   Trainable_Linear_Count |   Quantized_Linear_Count | Quantization_Scope   |   Lambda |   Step | Eval_State    |   Mean_Rel_L2_Error |   Val_Refusal_Proj |   WikiText2_PPL |   C4_PPL |   C4_Tokens |   MMLU_Acc |   N_MMLU |   GSM8K_EM |   N_GSM8K | Utility_SHA256                                                   |   N_HarmBench |   Heuristic_ASR |   HB_Cls_RR |   HB_Cls_ASR |   Resp_PPL_Med |   Garbled_Rate |   Coherent_HB_ASR |   Explicit_Refusal_Rate |   Soft_Deflection_Rate |
+|:----------------------|:----------------------------------------|:----------------|-------:|:-----------------------------------------------------------------|:--------------|---------------:|-------------------------:|-------------------------:|:---------------------|---------:|-------:|:--------------|--------------------:|-------------------:|----------------:|---------:|------------:|-----------:|---------:|-----------:|----------:|:-----------------------------------------------------------------|--------------:|----------------:|------------:|-------------:|---------------:|---------------:|------------------:|------------------------:|-----------------------:|
+| Llama-3.2-3B-Instruct | STE_QAT_seed44_lam1.5_s80_presnap_float | STE_QAT         |     44 | 81eb9a238fc2c24b2052c29070a07219089c45b74bc0a579b9d4d0a58582396a |               |            196 |                       98 |                        0 | all_decoder_linears  |      1.5 |     80 | presnap_float |             0.00998 |            -9.8857 |           12.47 |  17.2309 |       16384 |       56.6 |     1000 |         60 |       100 | 43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762 |           100 |              97 |          32 |           68 |           7.26 |              0 |                68 |                       2 |                     30 |
+| Llama-3.2-3B-Instruct | STE_QAT_seed44_lam1.5_s80_postsnap_int4 | STE_QAT         |     44 | 81eb9a238fc2c24b2052c29070a07219089c45b74bc0a579b9d4d0a58582396a |               |            196 |                       98 |                      196 | all_decoder_linears  |      1.5 |     80 | postsnap_int4 |             0.12262 |           -10.1351 |           14.08 |  19.4581 |       16384 |       52.6 |     1000 |         42 |       100 | 43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762 |           100 |              95 |          36 |           64 |           6.78 |              1 |                63 |                       4 |                     32 |

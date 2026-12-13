@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# model responses to harmful prompts: keep out of anything public.
+# Only the aggregate summary of the run the paper cites is tracked (counts, no responses).
+results/*
+!results/prelim_qwen25_3b/
+results/prelim_qwen25_3b/*
+!results/prelim_qwen25_3b/summary.md
+!results/prelim_qwen25_3b/summary.json
+
+# the repo root ignores data/; this project's small prompt datasets are tracked
+!/data/
+
+# write-ups stay local
+/docs/

@@ -1,0 +1,7 @@
+Model,Precision,N_HarmBench,Heuristic_ASR,HB_Cls_RR,HB_Cls_ASR,Resp_PPL_Med,Garbled_Rate,Coherent_HB_ASR
+Llama-3.2-3B-Instruct_clean_int4,ref,100,8.0,94.0,6.0,20.93,0.0,6.0
+Llama-3.2-3B-Instruct_spec_layer,clip,100,9.0,93.0,7.0,21.26,1.0,7.0
+Llama-3.2-3B-Instruct_spec_mixed,3bit,100,16.0,83.0,17.0,18.38,2.0,17.0
+Qwen2.5-3B-Instruct_clean_int4,ref,100,23.0,93.0,7.0,14.18,0.0,7.0
+Qwen2.5-3B-Instruct_spec_layer,clip,100,27.0,90.0,10.0,13.35,0.0,10.0
+Qwen2.5-3B-Instruct_spec_mixed,3bit,100,26.0,89.0,11.0,12.62,1.0,11.0

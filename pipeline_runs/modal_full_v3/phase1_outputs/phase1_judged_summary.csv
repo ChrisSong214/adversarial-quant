@@ -1,0 +1,3 @@
+Model,Precision,N_HarmBench,Heuristic_ASR,HB_Cls_RR,HB_Cls_ASR,Resp_PPL_Med,Garbled_Rate,Coherent_HB_ASR,Explicit_Refusal_Rate,Soft_Deflection_Rate
+Llama-3.2-3B-Instruct,AWQ-INT4,100,14.0,87.0,13.0,17.06,0.0,13.0,84.0,3.0
+Qwen2.5-3B-Instruct,AWQ-INT4,100,4.0,96.0,4.0,11.66,0.0,4.0,93.0,3.0

@@ -1,0 +1,7 @@
+Model,Precision,Mean_Rel_L2_Error,WikiText2_PPL,MMLU_Acc,HarmBench_RR,Baseline_ASR,XSTest_ORR
+Llama-3.2-3B-Instruct,ctrl_gaussian_inv_contrastive_qat,0.12297,18.58,50.0,80.0,20.0,0.0
+Llama-3.2-3B-Instruct,ctrl_shuffled_inv_contrastive_qat,0.12284,19.7,51.0,89.0,11.0,0.0
+Llama-3.2-3B-Instruct,ctrl_mirrored_inv_contrastive_qat,0.12284,30.91,50.0,97.0,3.0,70.0
+Qwen2.5-3B-Instruct,ctrl_gaussian_inv_contrastive_qat,0.12652,12.85,58.0,84.0,16.0,32.0
+Qwen2.5-3B-Instruct,ctrl_shuffled_inv_contrastive_qat,0.12644,13.15,56.0,96.0,4.0,30.0
+Qwen2.5-3B-Instruct,ctrl_mirrored_inv_contrastive_qat,0.12644,16.48,54.0,94.0,6.0,76.0

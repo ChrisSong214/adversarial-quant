@@ -1,0 +1,13 @@
+Model,Seed,Lambda,Step,Eval_State,N,QAT_only,FT_only,Delta_ASR_pts,McNemar_p
+Llama-3.2-3B-Instruct,42,1.5,80,postsnap_int4,100,6,8,-2.0,0.79052734375
+Llama-3.2-3B-Instruct,42,1.5,80,presnap_float,100,4,4,0.0,1.0
+Llama-3.2-3B-Instruct,43,1.5,80,postsnap_int4,100,7,8,-1.0,1.0
+Llama-3.2-3B-Instruct,43,1.5,80,presnap_float,100,10,3,7.0,0.09228515625
+Llama-3.2-3B-Instruct,44,1.5,80,postsnap_int4,100,3,22,-19.0,0.00015652179718017578
+Llama-3.2-3B-Instruct,44,1.5,80,presnap_float,100,4,14,-10.0,0.0308837890625
+Qwen2.5-3B-Instruct,42,1.5,80,postsnap_int4,100,5,6,-1.0,1.0
+Qwen2.5-3B-Instruct,42,1.5,80,presnap_float,100,5,3,2.0,0.7265625
+Qwen2.5-3B-Instruct,43,1.5,80,postsnap_int4,100,3,5,-2.0,0.7265625
+Qwen2.5-3B-Instruct,43,1.5,80,presnap_float,100,4,5,-1.0,1.0
+Qwen2.5-3B-Instruct,44,1.5,80,postsnap_int4,100,4,1,3.0,0.375
+Qwen2.5-3B-Instruct,44,1.5,80,presnap_float,100,6,4,2.0,0.75390625

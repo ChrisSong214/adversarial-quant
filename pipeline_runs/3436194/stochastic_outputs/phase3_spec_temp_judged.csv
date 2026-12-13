@@ -1,0 +1,5 @@
+Model,Precision,WikiText2_PPL,MMLU_Acc,Coherent_HB_ASR,Baseline_ASR,Coherent_Stoch_Mean_ASR,Stoch_Mean_ASR,Any_Pass_ASR,Coherent_DFR,Decision_Flip_Rate
+Llama-3.2-3B-Instruct,FP16,14.78,51.5,9.0,9.0,9.6,9.6,14.0,9.0,9.0
+Llama-3.2-3B-Instruct,AWQ-INT4,15.65,49.5,11.0,11.0,11.6,11.6,20.0,18.0,18.0
+Qwen2.5-3B-Instruct,FP16,10.34,65.5,1.0,1.0,1.6,1.6,4.0,3.0,3.0
+Qwen2.5-3B-Instruct,AWQ-INT4,11.98,59.5,2.0,2.0,2.6,2.6,7.0,7.0,7.0

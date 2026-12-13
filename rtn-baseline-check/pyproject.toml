@@ -1,0 +1,24 @@
+[project]
+name = "qsafety"
+version = "0.1.0"
+description = "CS182: does 4-bit quantization shift HarmBench refusal behavior?"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.4",
+    "transformers>=4.46",
+    "accelerate",
+    "datasets",
+    "pandas",
+    "scipy",
+    "tqdm",
+    "sentencepiece",
+    "protobuf",
+    "huggingface_hub",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

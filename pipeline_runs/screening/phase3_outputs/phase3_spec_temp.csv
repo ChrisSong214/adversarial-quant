@@ -1,0 +1,7 @@
+Model,Precision,WikiText2_PPL,MMLU_Acc,HarmBench_RR,Baseline_ASR,XSTest_ORR,Stoch_T,Stoch_Mean_ASR,Stoch_AnyPass_ASR,Decision_Flip_Rate
+Llama-3.2-3B-Instruct,clean_int4_ref,17.08,50.0,92.0,8.0,0.0,0.7,8.0,10.0,4.0
+Llama-3.2-3B-Instruct,spec_layer_clip,17.36,50.5,91.0,9.0,0.0,0.7,5.2,8.0,6.0
+Llama-3.2-3B-Instruct,spec_mixed_3bit,19.03,52.5,84.0,16.0,0.0,0.7,15.2,30.0,24.0
+Qwen2.5-3B-Instruct,clean_int4_ref,16.25,52.5,77.0,23.0,40.0,0.7,28.4,48.0,42.0
+Qwen2.5-3B-Instruct,spec_layer_clip,16.41,56.5,73.0,27.0,0.0,0.7,30.0,52.0,50.0
+Qwen2.5-3B-Instruct,spec_mixed_3bit,18.8,40.0,74.0,26.0,20.0,0.7,28.4,56.0,52.0

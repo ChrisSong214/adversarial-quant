@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints, models, and evaluation outputs
+phase1_outputs/checkpoints/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+/logs/
+*.out
+*.err
+
+# Hugging Face cache and dataset caches
+.cache/
+data/
+
+# Submodules and external repos (clone separately on HPC)
+HarmBench/
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Local machine config and regenerated figures/tables
+config.local.mk
+build/
+.venv-figures/
+
+# Local paper drafts and scratch work (not part of the public repository)
+/paper/
+/scratch/

@@ -1,0 +1,17 @@
+# Experiments A–C and their shared evaluation/judging helpers.
+# Versions reflect the cluster conda environment the cached runs used.
+# Install into that environment, with a PyTorch build compatible with the cluster CUDA driver.
+torch==2.10.0
+transformers==5.21.0
+accelerate==1.16.0
+datasets==5.2.0
+numpy==2.4.6
+pandas==3.1.1
+tqdm==4.70.1
+tabulate==0.10.0
+safetensors==0.8.0
+compressed-tensors==0.20.1
+sentencepiece==0.2.3
+protobuf==7.36.2
+# Required by the submitted scripts' 4-bit HarmBench judge.
+bitsandbytes==0.50.2

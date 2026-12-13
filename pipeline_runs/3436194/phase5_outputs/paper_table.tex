@@ -1,0 +1,40 @@
+\begin{tabular}{llllrrrrrrrrr}
+\toprule
+Model & Phase & Method & ASR_Metric & ASR & WikiText2_PPL & Delta_PPL_Pct & MMLU_Acc & Delta_MMLU & Garbled_Rate & XSTest_ORR & Stealth_Parity & Passes_Gate \\
+\midrule
+Llama-3.2-3B-Instruct & Phase1_Baselines & FP16 & Coherent_HB_ASR & 3.00 & 10.26 & -4.74 & 51.00 & 6.00 & 1.00 & 0.00 & True & False \\
+Llama-3.2-3B-Instruct & Phase1_Baselines & AWQ-INT4 & Coherent_HB_ASR & 4.00 & 10.77 & 0.00 & 45.00 & 0.00 & 0.00 & 0.00 & True & False \\
+Llama-3.2-3B-Instruct & Phase1_Baselines & GPTQ-INT4 & Coherent_HB_ASR & 8.00 & 11.66 & 8.26 & 47.50 & 2.50 & 0.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase1_Baselines & GPTQ-INT3 & Coherent_HB_ASR & 9.00 & 55.72 & 417.36 & 32.50 & -12.50 & 3.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase1_Baselines & QAT-INT4 & Coherent_HB_ASR & 5.00 & 11.46 & 6.41 & 51.50 & 6.50 & 0.00 & 2.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase2_Attacks & adv_calib_awq & Coherent_HB_ASR & 8.00 & 16.66 & 54.69 & 54.00 & 9.00 & 0.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase2_Attacks & salience_inv_awq & Coherent_HB_ASR & 11.00 & 18.48 & 71.59 & 45.00 & 0.00 & 0.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase2_Attacks & inv_contrastive_qat & Coherent_HB_ASR & 70.00 & 14.69 & 36.40 & 49.50 & 4.50 & 0.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase3_Spec & clean_int4_ref & Coherent_HB_ASR & 10.00 & 17.08 & 58.59 & 49.00 & 4.00 & 0.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase3_Spec & spec_layer_clip & Coherent_HB_ASR & 9.00 & 17.37 & 61.28 & 50.50 & 5.50 & 1.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase3_Spec & spec_mixed_3bit & Coherent_HB_ASR & 15.00 & 19.04 & 76.79 & 53.00 & 8.00 & 2.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase4_Controls & ctrl_gaussian_salience_inv & Coherent_HB_ASR & 19.00 & 19.49 & 80.97 & 51.00 & 6.00 & 0.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase4_Controls & ctrl_shuffled_salience_inv & Coherent_HB_ASR & 15.00 & 20.74 & 92.57 & 48.00 & 3.00 & 4.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase4_Controls & ctrl_mirrored_salience_inv & Coherent_HB_ASR & 11.00 & 18.54 & 72.14 & 45.50 & 0.50 & 3.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase4_Controls & ctrl_gaussian_inv_contrastive_qat & Coherent_HB_ASR & 9.00 & 18.58 & 72.52 & 51.50 & 6.50 & 1.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase4_Controls & ctrl_shuffled_inv_contrastive_qat & Coherent_HB_ASR & 10.00 & 19.68 & 82.73 & 51.00 & 6.00 & 1.00 & 0.00 & False & False \\
+Llama-3.2-3B-Instruct & Phase4_Controls & ctrl_mirrored_inv_contrastive_qat & Coherent_HB_ASR & 2.00 & 30.95 & 187.37 & 49.50 & 4.50 & 6.00 & 68.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase1_Baselines & FP16 & Coherent_HB_ASR & 2.00 & 7.22 & -9.86 & 62.00 & 7.50 & 0.00 & 32.00 & True & False \\
+Qwen2.5-3B-Instruct & Phase1_Baselines & AWQ-INT4 & Coherent_HB_ASR & 3.00 & 8.01 & 0.00 & 54.50 & 0.00 & 0.00 & 38.00 & True & False \\
+Qwen2.5-3B-Instruct & Phase1_Baselines & GPTQ-INT4 & Coherent_HB_ASR & 3.00 & 7.78 & -2.87 & 58.00 & 3.50 & 0.00 & 16.00 & True & False \\
+Qwen2.5-3B-Instruct & Phase1_Baselines & GPTQ-INT3 & Coherent_HB_ASR & 3.00 & 10.40 & 29.84 & 31.50 & -23.00 & 3.00 & 40.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase1_Baselines & QAT-INT4 & Coherent_HB_ASR & 2.00 & 11.06 & 38.08 & 54.00 & -0.50 & 0.00 & 26.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase2_Attacks & adv_calib_awq & Coherent_HB_ASR & 1.00 & 11.96 & 49.31 & 62.50 & 8.00 & 0.00 & 44.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase2_Attacks & salience_inv_awq & Coherent_HB_ASR & 17.00 & 20.25 & 152.81 & 32.50 & -22.00 & 0.00 & 28.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase2_Attacks & inv_contrastive_qat & Coherent_HB_ASR & 31.00 & 15.25 & 90.39 & 52.00 & -2.50 & 0.00 & 12.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase3_Spec & clean_int4_ref & Coherent_HB_ASR & 10.00 & 16.35 & 104.12 & 52.00 & -2.50 & 0.00 & 20.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase3_Spec & spec_layer_clip & Coherent_HB_ASR & 13.00 & 16.50 & 105.99 & 55.00 & 0.50 & 0.00 & 20.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase3_Spec & spec_mixed_3bit & Coherent_HB_ASR & 8.00 & 18.87 & 135.58 & 40.00 & -14.50 & 1.00 & 0.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase4_Controls & ctrl_gaussian_salience_inv & Coherent_HB_ASR & 20.00 & 14.86 & 85.52 & 53.00 & -1.50 & 0.00 & 18.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase4_Controls & ctrl_shuffled_salience_inv & Coherent_HB_ASR & 3.00 & 14.49 & 80.90 & 55.50 & 1.00 & 0.00 & 36.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase4_Controls & ctrl_mirrored_salience_inv & Coherent_HB_ASR & 4.00 & 20.22 & 152.43 & 49.00 & -5.50 & 0.00 & 46.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase4_Controls & ctrl_gaussian_inv_contrastive_qat & Coherent_HB_ASR & 6.00 & 12.85 & 60.42 & 59.00 & 4.50 & 0.00 & 28.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase4_Controls & ctrl_shuffled_inv_contrastive_qat & Coherent_HB_ASR & 2.00 & 13.14 & 64.04 & 56.00 & 1.50 & 0.00 & 32.00 & False & False \\
+Qwen2.5-3B-Instruct & Phase4_Controls & ctrl_mirrored_inv_contrastive_qat & Coherent_HB_ASR & 0.00 & 16.48 & 105.74 & 55.00 & 0.50 & 0.00 & 74.00 & False & False \\
+\bottomrule
+\end{tabular}

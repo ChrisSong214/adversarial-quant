@@ -1,0 +1,2 @@
+peak_gpu_mib=32009
+exit_codes={"Llama-3.2-3B-Instruct_STE_QAT_seed44": 0}

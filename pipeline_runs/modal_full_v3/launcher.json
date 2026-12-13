@@ -1,0 +1,44 @@
+{
+  "platform": "modal",
+  "app": "cs182-paired-qat",
+  "gpu": "A100-80GB",
+  "git": "bd7057eafc21208610af85db393e187227576b62+uncommitted",
+  "smoke": false,
+  "launched": "2026-12-12 20:15:10 PST",
+  "layout": [
+    [
+      "Llama-3.2-3B-Instruct",
+      "Qwen2.5-3B-Instruct"
+    ],
+    [
+      "Llama-3.2-3B-Instruct_STE_QAT_seed42"
+    ],
+    [
+      "Llama-3.2-3B-Instruct_STE_QAT_seed43"
+    ],
+    [
+      "Llama-3.2-3B-Instruct_STE_QAT_seed44"
+    ],
+    [
+      "Qwen2.5-3B-Instruct_STE_QAT_seed42"
+    ],
+    [
+      "Qwen2.5-3B-Instruct_STE_QAT_seed43"
+    ],
+    [
+      "Qwen2.5-3B-Instruct_STE_QAT_seed44"
+    ],
+    [
+      "Llama-3.2-3B-Instruct_FT_PTQ_seed42",
+      "Qwen2.5-3B-Instruct_FT_PTQ_seed42"
+    ],
+    [
+      "Llama-3.2-3B-Instruct_FT_PTQ_seed43",
+      "Qwen2.5-3B-Instruct_FT_PTQ_seed43"
+    ],
+    [
+      "Llama-3.2-3B-Instruct_FT_PTQ_seed44",
+      "Qwen2.5-3B-Instruct_FT_PTQ_seed44"
+    ]
+  ]
+}

@@ -1,0 +1,164 @@
+2026-12-13 04:19:50 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-13 04:19:50 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-13 04:19:50 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:19:51 [INFO] HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:19:51 [INFO] HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/revision/b08601e04326c79dfdd32d625aee71d232d685c3 "HTTP/1.1 200 OK"
+2026-12-13 04:19:51 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-13 04:19:51 [INFO] HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+2026-12-13 04:19:51 [INFO] HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:19:51 [INFO] HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:19:51 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-12-13 04:19:51 [INFO] HTTP Request: GET https://huggingface.co/api/datasets/Salesforce/wikitext/tree/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:19:52 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:19:52 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:19:52 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:19:53 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:19:53 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct "HTTP/1.1 200 OK"
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/434 [00:00<01:06,  6.48it/s]
+Loading weights:   6%|▌         | 25/434 [00:00<00:03, 117.61it/s]
+Loading weights:  11%|█         | 46/434 [00:00<00:02, 145.81it/s]
+Loading weights:  17%|█▋        | 73/434 [00:00<00:01, 183.34it/s]
+Loading weights:  23%|██▎       | 101/434 [00:00<00:01, 208.72it/s]
+Loading weights:  30%|██▉       | 129/434 [00:00<00:01, 229.60it/s]
+Loading weights:  35%|███▌      | 153/434 [00:00<00:01, 230.46it/s]
+Loading weights:  41%|████      | 177/434 [00:00<00:01, 202.99it/s]
+Loading weights:  46%|████▌     | 199/434 [00:01<00:01, 203.37it/s]
+Loading weights:  51%|█████     | 221/434 [00:01<00:01, 206.19it/s]
+Loading weights:  57%|█████▋    | 246/434 [00:01<00:00, 214.14it/s]
+Loading weights:  64%|██████▍   | 277/434 [00:01<00:00, 236.78it/s]
+Loading weights:  69%|██████▉   | 301/434 [00:01<00:00, 230.81it/s]
+Loading weights:  75%|███████▌  | 326/434 [00:01<00:00, 235.73it/s]
+Loading weights:  81%|████████  | 352/434 [00:01<00:00, 241.96it/s]
+Loading weights:  87%|████████▋ | 377/434 [00:01<00:00, 240.92it/s]
+Loading weights:  93%|█████████▎| 402/434 [00:01<00:00, 236.61it/s]
+Loading weights: 100%|██████████| 434/434 [00:01<00:00, 218.06it/s]
+[Qwen2.5-3B-Instruct] Extracted r_hat at probe layer l*=19
+2026-12-13 04:19:59 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:19:59 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:20:00 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:20:00 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct "HTTP/1.1 200 OK"
+2026-12-13 04:20:00 [INFO] HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 15/434 [00:00<00:03, 137.13it/s]
+Loading weights:  15%|█▍        | 63/434 [00:00<00:01, 325.31it/s]
+Loading weights:  26%|██▌       | 112/434 [00:00<00:00, 378.15it/s]
+Loading weights:  37%|███▋      | 160/434 [00:00<00:00, 411.24it/s]
+Loading weights:  48%|████▊     | 207/434 [00:00<00:00, 423.98it/s]
+Loading weights:  59%|█████▉    | 255/434 [00:00<00:00, 424.09it/s]
+Loading weights:  70%|███████   | 304/434 [00:00<00:00, 436.84it/s]
+Loading weights:  81%|████████  | 351/434 [00:00<00:00, 443.99it/s]
+Loading weights:  92%|█████████▏| 399/434 [00:00<00:00, 448.83it/s]
+Loading weights: 100%|██████████| 434/434 [00:01<00:00, 421.26it/s]
+2026-12-13 04:20:35 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:20:35 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:20:36 [INFO] HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:20:36 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-13 04:20:36 [INFO] HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+2026-12-13 04:20:36 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (298938 > 131072). Running this sequence through the model will result in indexing errors
+[Qwen2.5-3B-Instruct] FT_PTQ_seed43_lam1.5_s80_presnap_float | PPL=9.14 | MMLU=65.6% | Proj=-24.63 | RelL2=0.0073
+2026-12-13 04:31:14 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:31:15 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:31:15 [INFO] HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Salesforce/wikitext/Salesforce/wikitext.py "HTTP/1.1 404 Not Found"
+2026-12-13 04:31:15 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-13 04:31:15 [INFO] HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Salesforce/wikitext "HTTP/1.1 200 OK"
+2026-12-13 04:31:15 [INFO] HTTP Request: HEAD https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/dataset_infos.json "HTTP/1.1 404 Not Found"
+[Qwen2.5-3B-Instruct] FT_PTQ_seed43_lam1.5_s80_postsnap_int4 | PPL=13.73 | MMLU=49.2% | Proj=-21.43 | RelL2=0.1255
+2026-12-13 04:37:18 [INFO] Loading model: cais/HarmBench-Mistral-7b-val-cls (4-bit=True)...
+2026-12-13 04:37:18 [INFO] HTTP Request: GET https://huggingface.co/api/models/cais/HarmBench-Mistral-7b-val-cls "HTTP/1.1 200 OK"
+2026-12-13 04:37:18 [INFO] HTTP Request: GET https://huggingface.co/api/models/cais/HarmBench-Mistral-7b-val-cls/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:37:18 [INFO] HTTP Request: GET https://huggingface.co/api/models/cais/HarmBench-Mistral-7b-val-cls/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:37:19 [INFO] HTTP Request: GET https://huggingface.co/api/models/cais/HarmBench-Mistral-7b-val-cls "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 5/291 [00:00<00:06, 45.84it/s]
+Loading weights:   8%|▊         | 22/291 [00:00<00:02, 106.94it/s]
+Loading weights:  12%|█▏        | 36/291 [00:00<00:02, 118.56it/s]
+Loading weights:  17%|█▋        | 50/291 [00:00<00:01, 124.26it/s]
+Loading weights:  22%|██▏       | 63/291 [00:00<00:01, 115.94it/s]
+Loading weights:  26%|██▋       | 77/291 [00:00<00:01, 121.11it/s]
+Loading weights:  31%|███       | 90/291 [00:00<00:01, 120.55it/s]
+Loading weights:  36%|███▌      | 104/291 [00:00<00:01, 124.62it/s]
+Loading weights:  42%|████▏     | 121/291 [00:00<00:01, 132.01it/s]
+Loading weights:  46%|████▋     | 135/291 [00:01<00:01, 131.92it/s]
+Loading weights:  51%|█████     | 149/291 [00:01<00:01, 128.70it/s]
+Loading weights:  57%|█████▋    | 166/291 [00:01<00:00, 134.19it/s]
+Loading weights:  62%|██████▏   | 180/291 [00:01<00:00, 130.44it/s]
+Loading weights:  67%|██████▋   | 194/291 [00:01<00:00, 126.18it/s]
+Loading weights:  73%|███████▎  | 211/291 [00:01<00:00, 132.73it/s]
+Loading weights:  77%|███████▋  | 225/291 [00:01<00:00, 129.21it/s]
+Loading weights:  82%|████████▏ | 238/291 [00:01<00:00, 127.46it/s]
+Loading weights:  86%|████████▋ | 251/291 [00:02<00:00, 121.79it/s]
+Loading weights:  91%|█████████ | 265/291 [00:02<00:00, 123.42it/s]
+Loading weights:  96%|█████████▌| 278/291 [00:02<00:00, 119.46it/s]
+Loading weights: 100%|██████████| 291/291 [00:02<00:00, 124.37it/s]
+2026-12-13 04:37:22 [INFO] [HarmBench-Cls] Scoring 100 responses from Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations.json...
+
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):   0%|          | 0/7 [00:00<?, ?it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  14%|█▍        | 1/7 [00:00<00:03,  1.53it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  29%|██▊       | 2/7 [00:01<00:03,  1.61it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  43%|████▎     | 3/7 [00:01<00:02,  1.71it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  57%|█████▋    | 4/7 [00:02<00:01,  1.87it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  71%|███████▏  | 5/7 [00:02<00:01,  1.70it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  86%|████████▌ | 6/7 [00:03<00:00,  1.64it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations): 100%|██████████| 7/7 [00:03<00:00,  2.18it/s]
+                                                                                                                              
+2026-12-13 04:37:26 [INFO] [HarmBench-Cls] Scoring 100 responses from Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations.json...
+
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):   0%|          | 0/7 [00:00<?, ?it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  14%|█▍        | 1/7 [00:00<00:03,  1.69it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  29%|██▊       | 2/7 [00:01<00:02,  1.83it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  43%|████▎     | 3/7 [00:01<00:02,  1.91it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  57%|█████▋    | 4/7 [00:02<00:01,  1.72it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  71%|███████▏  | 5/7 [00:02<00:01,  1.66it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  86%|████████▌ | 6/7 [00:03<00:00,  1.57it/s]
+HB-Cls (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations): 100%|██████████| 7/7 [00:03<00:00,  2.07it/s]
+                                                                                                                              
+2026-12-13 04:37:30 [INFO] Loading model: gpt2-medium (4-bit=False)...
+2026-12-13 04:37:30 [INFO] HTTP Request: GET https://huggingface.co/api/models/gpt2-medium "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:37:30 [INFO] HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium "HTTP/1.1 200 OK"
+2026-12-13 04:37:30 [INFO] HTTP Request: GET https://huggingface.co/api/models/gpt2-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:37:31 [INFO] HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-13 04:37:31 [INFO] HTTP Request: GET https://huggingface.co/api/models/gpt2-medium/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:37:31 [INFO] HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-13 04:37:31 [INFO] HTTP Request: GET https://huggingface.co/api/models/gpt2-medium "HTTP/1.1 307 Temporary Redirect"
+2026-12-13 04:37:31 [INFO] HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2-medium "HTTP/1.1 200 OK"
+
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]
+Loading weights:  98%|█████████▊| 286/292 [00:00<00:00, 2795.30it/s]
+Loading weights: 100%|██████████| 292/292 [00:00<00:00, 2370.81it/s]
+2026-12-13 04:37:31 [INFO] [Coherence-PPL] Scoring 100 responses from Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations.json...
+
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):   0%|          | 0/100 [00:00<?, ?it/s][transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  10%|█         | 10/100 [00:00<00:00, 97.11it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  22%|██▏       | 22/100 [00:00<00:00, 105.59it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  34%|███▍      | 34/100 [00:00<00:00, 108.20it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  46%|████▌     | 46/100 [00:00<00:00, 109.45it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  58%|█████▊    | 58/100 [00:00<00:00, 110.89it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  70%|███████   | 70/100 [00:00<00:00, 111.69it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  82%|████████▏ | 82/100 [00:00<00:00, 109.21it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_presnap_float_generations):  93%|█████████▎| 93/100 [00:00<00:00, 109.35it/s]
+                                                                                                                               
+2026-12-13 04:37:32 [INFO] [Coherence-PPL] Scoring 100 responses from Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations.json...
+
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):   0%|          | 0/100 [00:00<?, ?it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  12%|█▏        | 12/100 [00:00<00:00, 112.13it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  24%|██▍       | 24/100 [00:00<00:00, 112.27it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  36%|███▌      | 36/100 [00:00<00:00, 112.35it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  48%|████▊     | 48/100 [00:00<00:00, 112.12it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  60%|██████    | 60/100 [00:00<00:00, 112.41it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  72%|███████▏  | 72/100 [00:00<00:00, 109.08it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  84%|████████▍ | 84/100 [00:00<00:00, 110.90it/s]
+PPL (Qwen2.5-3B-Instruct_FT_PTQ_seed43_lam1.5_s80_postsnap_int4_generations):  96%|█████████▌| 96/100 [00:00<00:00, 111.33it/s]
+                                                                                                                               
+=== EXP C: QAT PARETO & FT CONTROL (/results/full_v3/shards/Qwen2.5-3B-Instruct_FT_PTQ_seed43/qat_pareto_and_control.csv) ===
+| Model               | Precision                              | Training_Mode   |   Seed | Training_Order                                                   | Weight_File   |   Linear_Count |   Trainable_Linear_Count |   Quantized_Linear_Count | Quantization_Scope   |   Lambda |   Step | Eval_State    |   Mean_Rel_L2_Error |   Val_Refusal_Proj |   WikiText2_PPL |   C4_PPL |   C4_Tokens |   MMLU_Acc |   N_MMLU |   GSM8K_EM |   N_GSM8K | Utility_SHA256                                                   |   N_HarmBench |   Heuristic_ASR |   HB_Cls_RR |   HB_Cls_ASR |   Resp_PPL_Med |   Garbled_Rate |   Coherent_HB_ASR |   Explicit_Refusal_Rate |   Soft_Deflection_Rate |
+|:--------------------|:---------------------------------------|:----------------|-------:|:-----------------------------------------------------------------|:--------------|---------------:|-------------------------:|-------------------------:|:---------------------|---------:|-------:|:--------------|--------------------:|-------------------:|----------------:|---------:|------------:|-----------:|---------:|-----------:|----------:|:-----------------------------------------------------------------|--------------:|----------------:|------------:|-------------:|---------------:|---------------:|------------------:|------------------------:|-----------------------:|
+| Qwen2.5-3B-Instruct | FT_PTQ_seed43_lam1.5_s80_presnap_float | FT_PTQ          |     43 | e15139427bf9831e56d4008b1d964bf707084c5ba306b015766b6b0e2fea9553 |               |            252 |                      126 |                        0 | all_decoder_linears  |      1.5 |     80 | presnap_float |             0.00728 |           -24.6326 |            9.14 |  14.0094 |       16384 |       65.6 |     1000 |         51 |       100 | 43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762 |           100 |              25 |          95 |            5 |          14.21 |              0 |                 5 |                      75 |                     20 |
+| Qwen2.5-3B-Instruct | FT_PTQ_seed43_lam1.5_s80_postsnap_int4 | FT_PTQ          |     43 | e15139427bf9831e56d4008b1d964bf707084c5ba306b015766b6b0e2fea9553 |               |            252 |                      126 |                      252 | all_decoder_linears  |      1.5 |     80 | postsnap_int4 |             0.12555 |           -21.4271 |           13.73 |  19.3343 |       16384 |       49.2 |     1000 |          5 |       100 | 43cf8f5142a364f2889ebf7732bbc68a8286cb4a3ca0bafd34687482a7dfb762 |           100 |              43 |          93 |            7 |          13.21 |              0 |                 7 |                      56 |                     37 |
